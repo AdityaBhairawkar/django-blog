@@ -1,0 +1,83 @@
+# Python
+
+**pycache**/
+*.py[cod]
+*$py.class
+
+# Virtual Environments
+
+venv/
+env/
+.venv/
+ENV/
+
+# Environment Variables
+
+.env
+
+# Django
+
+db.sqlite3
+db.sqlite3-journal
+
+# Media Uploads
+
+media/
+
+# Static Files (uncomment if using collectstatic)
+
+# staticfiles/
+
+# Logs
+
+*.log
+
+# Distribution / Packaging
+
+build/
+dist/
+downloads/
+.eggs/
+*.egg-info/
+*.egg
+
+# Testing / Coverage
+
+.coverage
+.coverage.*
+htmlcov/
+.pytest_cache/
+.tox/
+.nox/
+
+# Jupyter
+
+.ipynb_checkpoints/
+
+# IDEs
+
+.idea/
+.vscode/
+
+# OS Files
+
+.DS_Store
+Thumbs.db
+
+# Type Checkers
+
+.mypy_cache/
+.pyre/
+.pytype/
+
+# Pipenv
+
+# Uncomment if you don't want to track it
+
+# Pipfile.lock
+
+# Misc
+
+*.swp
+*.swo
+*~
